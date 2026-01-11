@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*-checkpoint.ipynb
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NLP Specific
+# Models and embeddings
+*.bin
+*.model
+*.vec
+word2vec/
+glove/
+
+# Data
+data/
+datasets/
+corpora/
+*.txt
+*.csv
+
+# NLTK data
+nltk_data/
+
+# Trained models
+models/
+checkpoints/
+*.h5
+*.pkl
+*.pickle
+
+# Large files
+*.zip
+*.tar.gz
